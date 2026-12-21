@@ -1,0 +1,49 @@
+name: Hibileaf Android 构建
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: 安装 Android SDK 37
+        run: sdkmanager "platforms;android-37" "build-tools;37.0.0"
+      - name: 运行单元测试并构建未签名的正式版
+        run: bash ./gradlew --no-daemon :app:testDebugUnitTest :app:assembleRelease :app:bundleRelease
+      - name: 确认正式版不含调试示例入口
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          for pattern in ("apk/release/*-unsigned.apk", "bundle/release/*.aab"):
+              [archive] = Path("app/build/outputs").glob(pattern)
+              with ZipFile(archive) as z:
+                  if any(name.endswith("assets/preview_months") for name in z.namelist()):
+                      raise SystemExit(f"{archive.name} 包含调试示例入口")
+                  print(f"已检查 {archive.name}")
+          PY
+      - name: 保存未签名安装包和测试报告
+        uses: actions/upload-artifact@v7
+        with:
+          name: Hibileaf-unsigned-${{ github.run_number }}
+          path: |
+            app/build/outputs/apk/release/*-unsigned.apk
+            app/build/outputs/bundle/release/*.aab
+            app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: error
+          retention-days: 7
