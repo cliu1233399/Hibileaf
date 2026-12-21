@@ -80,11 +80,16 @@ class LanguageTest {
             assertEquals(summary, t.recommendation("file:///private.apk"))
             val url = "https://example.org/download"
             val linked = t.recommendation(" $url ")
-            assertTrue(linked.endsWith(t.format(R.string.share_download, BuildConfig.VERSION_NAME) + "\n" + url))
+            assertTrue(linked.contains(t.format(R.string.share_download, BuildConfig.VERSION_NAME) + "\n" + url))
             assertEquals(1, linked.lines().count { it == url })
             assertFalse(linked.contains(t[R.string.author_tip_url]))
+            val actual = t.recommendation()
+            assertEquals(1, actual.lines().count { it == "https://github.com/cliu1233399/Hibileaf/releases/latest" })
+            assertTrue(actual.endsWith(t[R.string.install_help]))
+            assertFalse(actual.contains(entry.body))
             when (language) {
                 AppLanguage.CHINESE -> {
+                    assertTrue(actual.endsWith("不会装就把这段链接发给ai助手，让它一步步教你"))
                     assertEquals("拾日册·日々",t[R.string.app_name])
                     assertEquals("2024年2月29日",t.date(today))
                     assertEquals("星期四",t.weekday(today))
