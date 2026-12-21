@@ -108,7 +108,7 @@
     <string name="browsing_note">Drag down for earlier days and up toward today. Pinch to switch views. Slide along the right edge to move quickly, then move your finger left for finer control.</string>
     <string name="cover_tip">Use the cover button at the bottom of Month or Year to choose a title and photos.</string>
     <string name="support">Support the creator</string>
-    <string name="support_note">Share %1$s with a friend or leave a tip.</string>
+    <string name="support_note">Leave an optional tip to support development.</string>
     <string name="storage_note">%1$s · %2$s\nEntries are stored only on this device. Back up before uninstalling and keep your backup safe.</string>
     <string name="backup_password_note">Leave blank for an unencrypted backup. If you forget the password, you cannot restore it.</string>
     <string name="restore_password_note">If dates overlap, the local entry stays and the backup copy goes to trash. Leave the password blank for unencrypted backups.</string>
@@ -169,13 +169,23 @@
     <string name="save_cover">Save cover</string>
     <string name="recommendation">Try %1$s, a journal that stays on your device. Give each month and year a title and choose your favorite photos for the cover.</string>
     <string name="error_open">No app is available to open this.</string>
-    <string name="support_intro">Thank you for writing with %1$s. Sharing it with a friend who loves to journal helps support this project.</string>
+    <string name="support_intro">Thank you for recording your days with %1$s. It’s free, with no ads, and every feature will stay free.</string>
+    <string name="support_body">If this journal has helped you save moments worth revisiting, a small tip would be welcome. Tips will help cover app store fees and the development of an iOS version so more people can use it.</string>
+    <string name="share_options">Send the APK or share a download link.</string>
+    <string name="send_apk">Send APK</string>
+    <string name="apk_detail">Send the Android app installed on this device (version %1$s).</string>
+    <string name="preparing_apk">Preparing APK…</string>
+    <string name="split_apk">This installation uses split APKs. Please share the download link instead.</string>
+    <string name="apk_failed">Could not prepare the APK. Try again or share the download link.</string>
+    <string name="share_link">Share download link</string>
+    <string name="link_detail">Send the app description, latest download link and an installation tip.</string>
+    <string name="install_help">Need help installing? Send this link to an AI assistant and ask it to walk you through each step.</string>
     <string name="share">Share with a friend</string>
     <string name="share_version">Android version %1$s</string>
-    <string name="share_download">Download version %1$s for Android</string>
+    <string name="share_download">Android %1$s · Download the latest version</string>
     <string name="share_note">Your entries and photos stay private.</string>
     <string name="tips">Leave a tip</string>
-    <string name="tips_note">Opens Afdian in your browser. Tips are optional and all features are free.</string>
+    <string name="tips_note">Opens Afdian in your browser. Tips are entirely voluntary. All features are available with or without a tip.</string>
 
     <plurals name="recorded_days">
         <item quantity="one">%1$d day logged</item>
@@ -248,7 +258,6 @@
         <item>Original</item>
     </string-array>
     <!-- Public HTTPS destinations. Leave blank until the relevant channel is ready. -->
-    <!-- Set this to the public HTTPS download page for this build when it is available. -->
-    <string name="app_share_url" translatable="false"></string>
+    <string name="app_share_url" translatable="false">https://github.com/cliu1233399/Hibileaf/releases/latest</string>
     <string name="author_tip_url" translatable="false">https://afdian.com/a/hibileaf</string>
 </resources>
