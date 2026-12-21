@@ -108,7 +108,7 @@
     <string name="browsing_note">向下拖看过去，向上回到今天。双指捏合切换到月和年。按住右侧轨道快进，手指往左移再上下滑可精细选择。</string>
     <string name="cover_tip">在月、年视图底部点「编辑月封面」或「编辑年封面」，可以单独命名和选照片。</string>
     <string name="support">支持作者</string>
-    <string name="support_note">分享给朋友，或自愿打赏支持%1$s。</string>
+    <string name="support_note">自愿打赏，支持后续开发。</string>
     <string name="storage_note">%1$s · %2$s\n日记只保存在本机。卸载前请先备份，并妥善保管备份文件。</string>
     <string name="backup_password_note">留空会生成未加密的备份。设置密码后请牢记，遗忘将无法恢复。</string>
     <string name="restore_password_note">若同一天有两篇，保留本机日记，将备份中的那篇放入回收站。未加密的备份请留空密码。</string>
@@ -169,13 +169,23 @@
     <string name="save_cover">保存封面</string>
     <string name="recommendation">推荐你试试「%1$s」。把日记装进手机里的档案柜，给每个月、每一年起个名字，选几张喜欢的照片做封面。日记只保存在本机。</string>
     <string name="error_open">没有找到能打开此内容的应用。</string>
-    <string name="support_intro">谢谢你用「%1$s」记录生活。把它推荐给喜欢写日记的朋友，就是一份支持。</string>
+    <string name="support_intro">谢谢你用「%1$s」记录生活。它免费、没有广告，所有功能都可以一直用。</string>
+    <string name="support_body">如果它陪你留下了一些值得回看的日子，可以随手支持一点。攒下的钱会用来上架应用商店、做 iOS 版，让更多人能用上。</string>
+    <string name="share_options">发送安装包或分享下载链接。</string>
+    <string name="send_apk">发送安装包</string>
+    <string name="apk_detail">发送本机安装的 Android 版 %1$s（APK）。</string>
+    <string name="preparing_apk">正在准备安装包…</string>
+    <string name="split_apk">当前版本分包安装，请改用下载链接。</string>
+    <string name="apk_failed">无法准备安装包，请重试或分享下载链接。</string>
+    <string name="share_link">分享下载链接</string>
+    <string name="link_detail">发送应用介绍、最新版下载地址和安装提示。</string>
+    <string name="install_help">不会装就把这段链接发给ai助手，让它一步步教你</string>
     <string name="share">分享给朋友</string>
     <string name="share_version">Android 版 %1$s</string>
-    <string name="share_download">下载 Android 版 %1$s</string>
+    <string name="share_download">Android 版 %1$s · 下载最新版</string>
     <string name="share_note">分享内容不包含你的日记或照片。</string>
     <string name="tips">自愿打赏</string>
-    <string name="tips_note">将在浏览器中打开爱发电。打赏完全自愿，所有功能都可以免费使用。</string>
+    <string name="tips_note">将在浏览器中打开爱发电，完全自愿，不打赏也不影响任何功能</string>
 
     <plurals name="recorded_days">
         <item quantity="other">记录了 %1$d 天</item>
