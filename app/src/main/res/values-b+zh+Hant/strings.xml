@@ -1,0 +1,4 @@
+<resources>
+    <!-- The launcher can use the system locale even when the app uses Simplified Chinese. -->
+    <string name="app_name">拾日册·日々</string>
+</resources>

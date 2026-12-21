@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <!-- Match the folder when a launcher's movement exposes the outer layer. -->
+    <gradient android:angle="270" android:startColor="#485321"
+        android:centerColor="#81863C" android:endColor="#6F7735" />
+</shape>

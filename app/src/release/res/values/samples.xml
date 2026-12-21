@@ -1,0 +1,4 @@
+<resources>
+    <!-- The debug build provides localized samples. Release contains no example entries. -->
+    <string-array name="sample_entries" />
+</resources>

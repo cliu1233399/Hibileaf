@@ -1,0 +1,254 @@
+<resources>
+    <string name="app_name">Hibileaf</string>
+    <string name="language">Language</string>
+    <string name="choose_language">Choose your language</string>
+    <string name="language_hint">You can change this later in Settings.</string>
+    <string name="next_step">Continue</string>
+    <string name="apply_language">Apply</string>
+    <string name="tagline">One leaf for every day.</string>
+    <string name="start_question">When does your story begin?</string>
+    <string name="start_hint">Try your birthday. You can change the date in Settings.</string>
+    <string name="start_existing">Your entries will stay. You can change the start date in Settings.</string>
+    <string name="pick_start">Choose a start date</string>
+    <string name="start_today">Start today</string>
+    <string name="start_from">Start on %1$s</string>
+    <string name="search_entries">Search entries</string>
+    <string name="settings">Settings</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="got_it">Got it</string>
+    <string name="retry_save">Retry save</string>
+    <string name="clear">Clear</string>
+    <string name="back">‹  Back</string>
+    <string name="open">Open</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="year_recap">Year in review</string>
+    <string name="today">Today</string>
+    <string name="weekday_today">%1$s · Today</string>
+    <string name="memory">Open this memory</string>
+    <string name="blank_period">No entries yet</string>
+    <string name="blank_today">Keep a little of today.</string>
+    <string name="blank_day">A blank page for this day.</string>
+    <string name="tap_write">Tap to write   ↗</string>
+    <string name="archive_hint">One day, one story at a time.</string>
+    <string name="edit_month_cover">Edit month cover</string>
+    <string name="edit_year_cover">Edit year cover</string>
+    <string name="go_today">Today  ⌃</string>
+    <string name="prev_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="prev_year">Previous year</string>
+    <string name="next_year">Next year</string>
+    <string name="prev_years">Previous 12 years</string>
+    <string name="next_years">Next 12 years</string>
+    <string name="select_year">Choose year</string>
+    <string name="select_month">Choose month</string>
+    <string name="back_calendar">Back to calendar</string>
+    <string name="has_entry">Entry</string>
+    <string name="jump">Go</string>
+    <string name="jump_date">Go to date</string>
+    <string name="search_title">Find a day</string>
+    <string name="search_hint">Search entries and captions</string>
+    <string name="mood">Mood</string>
+    <string name="weather">Weather</string>
+    <string name="seal">Seal</string>
+    <string name="has_photo">With photos</string>
+    <string name="no_results">No matching entries</string>
+    <string name="sample">Sample</string>
+    <string name="fold">⌄  Close</string>
+    <string name="sample_entry">Sample</string>
+    <string name="saved">Saved</string>
+    <string name="saving">Saving…</string>
+    <string name="write_own">Write my own</string>
+    <string name="done">Done</string>
+    <string name="edit">Edit</string>
+    <string name="more">More</string>
+    <string name="no_mood">No mood</string>
+    <string name="no_weather">No weather</string>
+    <string name="caption_hint">Cover caption · defaults to your first sentence</string>
+    <string name="entry_hint">What would you like to remember?</string>
+    <string name="text_tool">Text</string>
+    <string name="photo_tool">＋ Photo</string>
+    <string name="sticker_tool">Sticker</string>
+    <string name="paper_tool">Paper</string>
+    <string name="finish_item">Done</string>
+    <string name="frame_tool">Frame</string>
+    <string name="bring_front">To front</string>
+    <string name="send_back">To back</string>
+    <string name="remove">Remove</string>
+    <string name="choose_seal">Cover seal</string>
+    <string name="choose_sticker">Choose a sticker</string>
+    <string name="choose_frame">Photo style</string>
+    <string name="choose_paper">Choose paper</string>
+    <string name="this_day">This entry</string>
+    <string name="editor_help">Drag photos and stickers with one finger. Use two fingers to rotate or resize. Select an item to change its layer using the toolbar below.</string>
+    <string name="move_to_trash">Move to trash</string>
+    <string name="move_prompt">Move to trash?</string>
+    <string name="move_note">You can restore it in Settings within 30 days.</string>
+    <string name="move_confirm">Move</string>
+    <string name="remove_prompt">Remove from this page?</string>
+    <string name="remove_note">The original photo stays in your gallery.</string>
+    <string name="demo">Six months of samples</string>
+    <string name="demo_note">Shown for this session only. Samples stay out of backups and exports.</string>
+    <string name="archive_start">Start date</string>
+    <string name="haptic">Haptic feedback</string>
+    <string name="haptic_note">Feel a gentle tap when a folder settles or you switch views.</string>
+    <string name="paper_sound">Page sounds</string>
+    <string name="paper_sound_note">Play a rustle when you open or close an entry.</string>
+    <string name="backup">Full backup</string>
+    <string name="backup_note">Includes entries, photos, layouts, covers, settings and trash. Optional password protection.</string>
+    <string name="restore_backup">Restore backup</string>
+    <string name="restore_note">Merge entries, keep existing custom covers and restore the sound and haptic settings from the backup.</string>
+    <string name="export_pdf">Export PDF album</string>
+    <string name="export_note">Choose a date range to read or print.</string>
+    <string name="trash">Trash</string>
+    <string name="trash_note">Entries in trash · %1$d. Automatically deleted after 30 days.</string>
+    <string name="browsing">Browsing tips</string>
+    <string name="browsing_note">Drag down for earlier days and up toward today. Pinch to switch views. Slide along the right edge to move quickly, then move your finger left for finer control.</string>
+    <string name="cover_tip">Use the cover button at the bottom of Month or Year to choose a title and photos.</string>
+    <string name="support">Support the creator</string>
+    <string name="support_note">Share %1$s with a friend or leave a tip.</string>
+    <string name="storage_note">%1$s · %2$s\nEntries are stored only on this device. Back up before uninstalling and keep your backup safe.</string>
+    <string name="backup_password_note">Leave blank for an unencrypted backup. If you forget the password, you cannot restore it.</string>
+    <string name="restore_password_note">If dates overlap, the local entry stays and the backup copy goes to trash. Leave the password blank for unencrypted backups.</string>
+    <string name="backup_password">Password (optional)</string>
+    <string name="repeat_password">Repeat password</string>
+    <string name="save_to">Choose where to save</string>
+    <string name="select_backup">Choose backup</string>
+    <string name="pdf_album">PDF album</string>
+    <string name="from_date">From</string>
+    <string name="to_date">To</string>
+    <string name="album_start">Album start date</string>
+    <string name="album_end">Album end date</string>
+    <string name="pdf_details">Entries · %1$d. Blank days are skipped. The PDF is unencrypted.</string>
+    <string name="export_file">Export</string>
+    <string name="empty_trash">Trash is empty.</string>
+    <string name="untitled_entry">Photos, stickers or mood</string>
+    <string name="restore">Restore</string>
+    <string name="delete">Delete forever</string>
+    <string name="restore_prompt">Restore this entry?</string>
+    <string name="restore_conflict">The existing entry for that day will move to trash.</string>
+    <string name="delete_prompt">Delete forever?</string>
+    <string name="delete_note">You will not be able to recover this entry or its photos from trash.</string>
+    <string name="select_again">Choose the backup file again.</string>
+    <string name="select_dates_again">Choose the dates again.</string>
+    <string name="saved_backup">Backup saved</string>
+    <string name="restored">Backup restored</string>
+    <string name="restored_conflicts">Restored. Backup entries moved to trash because dates overlapped · %1$d.</string>
+    <string name="saved_pdf">PDF album saved</string>
+    <string name="error_backup">Backup failed. Check the location and available space.</string>
+    <string name="error_restore">Could not restore. Check the backup, password and free space.</string>
+    <string name="error_pdf">Export failed. Check the location and available space.</string>
+    <string name="error_read">Could not read your journal. The original file is intact.</string>
+    <string name="error_save">Could not save. Check the space on your device and try again.</string>
+    <string name="error_photo">Could not open that photo. Choose another one.</string>
+    <string name="error_change">Could not save changes. Check the space on your device.</string>
+    <string name="gallery">Gallery</string>
+    <string name="cover_heading">%1$s cover</string>
+    <string name="reset_cover">Reset</string>
+    <string name="month_title">Month title (optional)</string>
+    <string name="year_title">Year title (optional)</string>
+    <string name="year_caption">A line for the year</string>
+    <string name="month_caption">A line for the month</string>
+    <string name="title_hint">Leave blank to use the caption or first sentence of the latest entry with text in this period.</string>
+    <string name="cover_photos">Cover photos</string>
+    <string name="auto_photos">Automatic</string>
+    <string name="manual_photos">Pick photos</string>
+    <string name="auto_year">Up to four photos, one per quarter. We use the first photo from the latest entry with photos in each quarter.</string>
+    <string name="auto_month">Up to three photos, newest entries first, from the bottom layer up.</string>
+    <string name="no_auto_photos">No photos in these entries. Choose Pick photos to add one from your gallery.</string>
+    <string name="auto_photo_number">Automatic photo %1$d</string>
+    <string name="photo_count">Selected %1$d of %2$d</string>
+    <string name="add_gallery">＋ From gallery</string>
+    <string name="no_photos">Add a photo from your gallery or keep just the title.</string>
+    <string name="pick_photos_help">Tap photos in the order you want. Tap again to deselect. Leave empty to hide photos.</string>
+    <string name="selected_number">Photo %1$d</string>
+    <string name="photo_not_selected">Not selected</string>
+    <string name="photo_label">Photo · %1$s</string>
+    <string name="save_cover">Save cover</string>
+    <string name="recommendation">Try %1$s, a journal that stays on your device. Give each month and year a title and choose your favorite photos for the cover.</string>
+    <string name="error_open">No app is available to open this.</string>
+    <string name="support_intro">Thank you for writing with %1$s. Sharing it with a friend who loves to journal helps support this project.</string>
+    <string name="share">Share with a friend</string>
+    <string name="share_version">Android version %1$s</string>
+    <string name="share_download">Download version %1$s for Android</string>
+    <string name="share_note">Your entries and photos stay private.</string>
+    <string name="tips">Leave a tip</string>
+    <string name="tips_note">Opens Afdian in your browser. Tips are optional and all features are free.</string>
+
+    <plurals name="recorded_days">
+        <item quantity="one">%1$d day logged</item>
+        <item quantity="other">%1$d days logged</item>
+    </plurals>
+    <plurals name="entry_results">
+        <item quantity="one">%1$d entry</item>
+        <item quantity="other">%1$d entries</item>
+    </plurals>
+
+    <string-array name="view_levels">
+        <item>Day</item>
+        <item>Month</item>
+        <item>Year</item>
+    </string-array>
+    <string-array name="week_short">
+        <item>Mo</item>
+        <item>Tu</item>
+        <item>We</item>
+        <item>Th</item>
+        <item>Fr</item>
+        <item>Sa</item>
+        <item>Su</item>
+    </string-array>
+    <string-array name="moods">
+        <item>Happy</item>
+        <item>Calm</item>
+        <item>Joyful</item>
+        <item>Eager</item>
+        <item>Moved</item>
+        <item>Relaxed</item>
+        <item>Longing</item>
+        <item>Tired</item>
+        <item>Sad</item>
+        <item>Anxious</item>
+        <item>Angry</item>
+        <item>Lost</item>
+    </string-array>
+    <string-array name="skies">
+        <item>Sunny</item>
+        <item>Cloudy</item>
+        <item>Overcast</item>
+        <item>Drizzle</item>
+        <item>Heavy rain</item>
+        <item>Storm</item>
+        <item>Snow</item>
+        <item>Windy</item>
+        <item>Fog</item>
+        <item>Rainbow</item>
+    </string-array>
+    <string-array name="stamps">
+        <item>Leaf</item>
+        <item>Coffee</item>
+        <item>Moon</item>
+        <item>Flower</item>
+        <item>Cloud</item>
+        <item>Paw</item>
+        <item>Postmark</item>
+        <item>Sprout</item>
+    </string-array>
+    <string-array name="papers">
+        <item>Ivory</item>
+        <item>Lined</item>
+        <item>Grid</item>
+        <item>Vintage</item>
+    </string-array>
+    <string-array name="frames">
+        <item>Instant</item>
+        <item>Stamp</item>
+        <item>Original</item>
+    </string-array>
+    <!-- Public HTTPS destinations. Leave blank until the relevant channel is ready. -->
+    <!-- Set this to the public HTTPS download page for this build when it is available. -->
+    <string name="app_share_url" translatable="false"></string>
+    <string name="author_tip_url" translatable="false">https://afdian.com/a/hibileaf</string>
+</resources>

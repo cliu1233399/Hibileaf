@@ -1,0 +1,46 @@
+<resources>
+    <string-array name="sample_entries">
+        <item>下楼买了面包，回来时还热着。</item>
+        <item>窗外下了一下午的雨。</item>
+        <item>巷口的小猫今天肯让我摸了。</item>
+        <item>在回家的路上看见一弯月亮。</item>
+        <item>捡到一片叶子，夹进了书里。</item>
+        <item>收到一张远方寄来的明信片。</item>
+        <item>阳台的小盆栽冒出了新芽。</item>
+        <item>翻开新本子，在扉页写下了名字。\n第一行字写得很慢。</item>
+        <item>雷声一响，索性把书拿到窗边。\n热茶续了两次，雨也停了。</item>
+        <item>一只橘猫坐在车筐里等人。</item>
+        <item>饭后绕远路，走到了河边。</item>
+        <item>给老朋友寄了几张照片。</item>
+        <item>雨点落在伞上，听着像一首小曲。</item>
+        <item>在屋顶坐到第一颗星星亮起来。</item>
+        <item>提前下班，买了一碗热汤面。</item>
+        <item>把薄荷分了一盆给邻居。</item>
+        <item>有人在门把手上挂了一袋梨。\n纸条上写着，记得挑软的先吃。</item>
+        <item>天桥上，好多人停下来拍彩虹。</item>
+        <item>洗好的床单晒了一整天。</item>
+        <item>在二手书里翻到一张旧车票。</item>
+        <item>煎蛋的边缘刚好有点脆。</item>
+        <item>风穿过树梢，听起来像海浪。</item>
+        <item>躲雨的时候，认识了书店的猫。</item>
+        <item>和妈妈通电话，一直聊到天黑。</item>
+        <item>给桌上的小花瓶挑了几枝雏菊。</item>
+        <item>坐上没坐过的公交车，去了终点站。\n那里有一座很小的公园，一棵很大的树。</item>
+        <item>雾散了，远处的桥慢慢露出来。</item>
+        <item>院子里的小猫开始认得我的脚步。</item>
+        <item>试着做了一次外婆的番茄汤。</item>
+        <item>在长椅上看完了最后一章。</item>
+        <item>把明天要穿的衣服放在了椅背上。</item>
+        <item>花市刚开门，地上还湿漉漉的。</item>
+        <item>一片小叶子跟着我坐了三站地铁。</item>
+        <item>烤面包的香气飘到了楼道里。</item>
+        <item>听到一首歌，想起以前住过的小街。</item>
+        <item>收到一封很长的手写回信。\n信封里还有一枚压平的花瓣。</item>
+        <item>猫趴在腿上，陪我看完了一部电影。</item>
+        <item>给窗台上的花换了土。</item>
+        <item>睡到自然醒，慢慢吃了一顿早饭。</item>
+        <item>把想去的小店圈在了地图上。</item>
+        <item>晚归的时候，客厅里留着一盏灯。</item>
+        <item>拍到了挂在树枝上的月亮。</item>
+    </string-array>
+</resources>

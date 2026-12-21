@@ -1,0 +1,248 @@
+<resources>
+    <string name="app_name">拾日册·日々</string>
+    <string name="language">语言</string>
+    <string name="choose_language">选择语言</string>
+    <string name="language_hint">以后可以在设置中更改。</string>
+    <string name="next_step">继续</string>
+    <string name="apply_language">应用</string>
+    <string name="tagline">一日一叶，拾日成册。</string>
+    <string name="start_question">想从哪一天开始收藏？</string>
+    <string name="start_hint">可以选生日，以后也能在设置中更改。</string>
+    <string name="start_existing">已有的记录会保留，起始日期可在设置中更改。</string>
+    <string name="pick_start">选择起始日期</string>
+    <string name="start_today">从今天开始</string>
+    <string name="start_from">从%1$s开始</string>
+    <string name="search_entries">搜索日记</string>
+    <string name="settings">设置</string>
+    <string name="close">关闭</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="got_it">知道了</string>
+    <string name="retry_save">重试保存</string>
+    <string name="clear">清除</string>
+    <string name="back">‹  返回</string>
+    <string name="open">打开</string>
+    <string name="previous">上一份</string>
+    <string name="next">下一份</string>
+    <string name="year_recap">年度回忆</string>
+    <string name="today">今天</string>
+    <string name="weekday_today">%1$s · 今天</string>
+    <string name="memory">翻开这份回忆</string>
+    <string name="blank_period">这段时光，尚未落笔</string>
+    <string name="blank_today">把平凡的日子，轻轻收好。</string>
+    <string name="blank_day">这一天，留着一页空白。</string>
+    <string name="tap_write">轻触写日记   ↗</string>
+    <string name="archive_hint">日子慢慢过，故事慢慢写。</string>
+    <string name="edit_month_cover">编辑月封面</string>
+    <string name="edit_year_cover">编辑年封面</string>
+    <string name="go_today">回到今天  ⌃</string>
+    <string name="prev_month">上个月</string>
+    <string name="next_month">下个月</string>
+    <string name="prev_year">上一年</string>
+    <string name="next_year">下一年</string>
+    <string name="prev_years">上一组年份</string>
+    <string name="next_years">下一组年份</string>
+    <string name="select_year">选择年份</string>
+    <string name="select_month">选择月份</string>
+    <string name="back_calendar">返回日历</string>
+    <string name="has_entry">有日记</string>
+    <string name="jump">跳转</string>
+    <string name="jump_date">跳到日期</string>
+    <string name="search_title">找回那一天</string>
+    <string name="search_hint">搜索正文或封面短句</string>
+    <string name="mood">心情</string>
+    <string name="weather">天气</string>
+    <string name="seal">封贴</string>
+    <string name="has_photo">含照片</string>
+    <string name="no_results">没找到符合条件的日记</string>
+    <string name="sample">示例</string>
+    <string name="fold">⌄  收起</string>
+    <string name="sample_entry">示例日记</string>
+    <string name="saved">已保存</string>
+    <string name="saving">保存中…</string>
+    <string name="write_own">写自己的</string>
+    <string name="done">完成</string>
+    <string name="edit">编辑</string>
+    <string name="more">更多</string>
+    <string name="no_mood">未选心情</string>
+    <string name="no_weather">未选天气</string>
+    <string name="caption_hint">封面短句 · 留空自动摘取第一句</string>
+    <string name="entry_hint">今天，有什么想留下的？</string>
+    <string name="text_tool">文字</string>
+    <string name="photo_tool">＋ 照片</string>
+    <string name="sticker_tool">贴纸</string>
+    <string name="paper_tool">信纸</string>
+    <string name="finish_item">收好</string>
+    <string name="frame_tool">相框</string>
+    <string name="bring_front">置顶</string>
+    <string name="send_back">置底</string>
+    <string name="remove">移除</string>
+    <string name="choose_seal">封面贴纸</string>
+    <string name="choose_sticker">选一枚贴纸</string>
+    <string name="choose_frame">照片样式</string>
+    <string name="choose_paper">选择信纸</string>
+    <string name="this_day">这一天</string>
+    <string name="editor_help">编辑时，单指拖动照片和贴纸，双指旋转或缩放。选中后可在底部调整层级。</string>
+    <string name="move_to_trash">移到回收站</string>
+    <string name="move_prompt">移到回收站？</string>
+    <string name="move_note">30 天内可以在设置中找回。</string>
+    <string name="move_confirm">移入</string>
+    <string name="remove_prompt">从纸上移除？</string>
+    <string name="remove_note">不会影响手机相册里的原图。</string>
+    <string name="demo">半年示例</string>
+    <string name="demo_note">仅本次打开时展示，示例不参与备份和导出。</string>
+    <string name="archive_start">档案起始日期</string>
+    <string name="haptic">轻触反馈</string>
+    <string name="haptic_note">文件停稳、切换年月时轻轻一振</string>
+    <string name="paper_sound">翻纸声</string>
+    <string name="paper_sound_note">打开或收起日记时播放</string>
+    <string name="backup">完整备份</string>
+    <string name="backup_note">包含正文、照片、排版、月封面、年封面、设置和回收站，可选密码加密。</string>
+    <string name="restore_backup">恢复备份</string>
+    <string name="restore_note">合入本机日记，保留本机已有的自定义封面，采用备份中的声音和触感设置。</string>
+    <string name="export_pdf">导出 PDF 纪念册</string>
+    <string name="export_note">挑选一段日子，留作阅读或打印。</string>
+    <string name="trash">回收站</string>
+    <string name="trash_note">共 %1$d 篇，删除 30 天后自动清理。</string>
+    <string name="browsing">翻阅小提示</string>
+    <string name="browsing_note">向下拖看过去，向上回到今天。双指捏合切换到月和年。按住右侧轨道快进，手指往左移再上下滑可精细选择。</string>
+    <string name="cover_tip">在月、年视图底部点「编辑月封面」或「编辑年封面」，可以单独命名和选照片。</string>
+    <string name="support">支持作者</string>
+    <string name="support_note">分享给朋友，或自愿打赏支持%1$s。</string>
+    <string name="storage_note">%1$s · %2$s\n日记只保存在本机。卸载前请先备份，并妥善保管备份文件。</string>
+    <string name="backup_password_note">留空会生成未加密的备份。设置密码后请牢记，遗忘将无法恢复。</string>
+    <string name="restore_password_note">若同一天有两篇，保留本机日记，将备份中的那篇放入回收站。未加密的备份请留空密码。</string>
+    <string name="backup_password">备份密码（可选）</string>
+    <string name="repeat_password">再次输入密码</string>
+    <string name="save_to">选择保存位置</string>
+    <string name="select_backup">选择备份文件</string>
+    <string name="pdf_album">PDF 纪念册</string>
+    <string name="from_date">从</string>
+    <string name="to_date">到</string>
+    <string name="album_start">纪念册起始日期</string>
+    <string name="album_end">纪念册结束日期</string>
+    <string name="pdf_details">共 %1$d 篇，空白日期将跳过。PDF 不加密。</string>
+    <string name="export_file">导出</string>
+    <string name="empty_trash">回收站是空的。</string>
+    <string name="untitled_entry">有照片、贴纸或心情</string>
+    <string name="restore">恢复</string>
+    <string name="delete">永久删除</string>
+    <string name="restore_prompt">恢复这篇日记？</string>
+    <string name="restore_conflict">当天已有日记，它会被移至回收站。</string>
+    <string name="delete_prompt">永久删除？</string>
+    <string name="delete_note">将无法从回收站找回这篇日记和其中的照片。</string>
+    <string name="select_again">请重新选择备份文件。</string>
+    <string name="select_dates_again">请重新选择日期。</string>
+    <string name="saved_backup">完整备份已保存</string>
+    <string name="restored">备份已恢复</string>
+    <string name="restored_conflicts">已恢复。%1$d 篇同日备份已放进回收站。</string>
+    <string name="saved_pdf">纪念册已保存</string>
+    <string name="error_backup">备份失败，请检查可用空间和保存位置。</string>
+    <string name="error_restore">无法恢复，请检查备份文件、密码或剩余空间。</string>
+    <string name="error_pdf">导出失败，请检查可用空间和保存位置。</string>
+    <string name="error_read">无法读取日记，原文件已保留</string>
+    <string name="error_save">保存失败，请检查手机剩余空间，再重试保存。</string>
+    <string name="error_photo">这张照片无法打开，请重新选择。</string>
+    <string name="error_change">无法保存更改，请检查手机剩余空间。</string>
+    <string name="gallery">相册</string>
+    <string name="cover_heading">%1$s封面</string>
+    <string name="reset_cover">恢复默认</string>
+    <string name="month_title">月度标题（可选）</string>
+    <string name="year_title">年度标题（可选）</string>
+    <string name="year_caption">写一句话送给这一年</string>
+    <string name="month_caption">写一句话送给这个月</string>
+    <string name="title_hint">留空时，取这段时间最近一篇有文字的日记，优先用封面短句，其次用正文首句。</string>
+    <string name="cover_photos">封面照片</string>
+    <string name="auto_photos">自动挑选</string>
+    <string name="manual_photos">自己选</string>
+    <string name="auto_year">每个季度取最近一篇有照片的日记的第一张，最多 4 张。</string>
+    <string name="auto_month">按日记日期从近到远，再按每篇的图层顺序，最多取 3 张。</string>
+    <string name="no_auto_photos">这段时间还没有日记照片，可切换到「自己选」从相册添加。</string>
+    <string name="auto_photo_number">自动照片 %1$d</string>
+    <string name="photo_count">已选 %1$d / %2$d 张</string>
+    <string name="add_gallery">＋ 从相册添加</string>
+    <string name="no_photos">还没有照片。可以从相册添加，也可以只保留标题。</string>
+    <string name="pick_photos_help">轻触照片，按点选顺序排列。再点一次取消，留空则不放照片。</string>
+    <string name="selected_number">第%1$d张</string>
+    <string name="photo_not_selected">未选择</string>
+    <string name="photo_label">%1$s照片</string>
+    <string name="save_cover">保存封面</string>
+    <string name="recommendation">推荐你试试「%1$s」。把日记装进手机里的档案柜，给每个月、每一年起个名字，选几张喜欢的照片做封面。日记只保存在本机。</string>
+    <string name="error_open">没有找到能打开此内容的应用。</string>
+    <string name="support_intro">谢谢你用「%1$s」记录生活。把它推荐给喜欢写日记的朋友，就是一份支持。</string>
+    <string name="share">分享给朋友</string>
+    <string name="share_version">Android 版 %1$s</string>
+    <string name="share_download">下载 Android 版 %1$s</string>
+    <string name="share_note">分享内容不包含你的日记或照片。</string>
+    <string name="tips">自愿打赏</string>
+    <string name="tips_note">将在浏览器中打开爱发电。打赏完全自愿，所有功能都可以免费使用。</string>
+
+    <plurals name="recorded_days">
+        <item quantity="other">记录了 %1$d 天</item>
+    </plurals>
+    <plurals name="entry_results">
+        <item quantity="other">共 %1$d 篇日记</item>
+    </plurals>
+
+    <string-array name="view_levels">
+        <item>日</item>
+        <item>月</item>
+        <item>年</item>
+    </string-array>
+    <string-array name="week_short">
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>日</item>
+    </string-array>
+    <string-array name="moods">
+        <item>开心</item>
+        <item>平静</item>
+        <item>幸福</item>
+        <item>期待</item>
+        <item>感动</item>
+        <item>放松</item>
+        <item>想念</item>
+        <item>疲惫</item>
+        <item>难过</item>
+        <item>焦虑</item>
+        <item>生气</item>
+        <item>迷茫</item>
+    </string-array>
+    <string-array name="skies">
+        <item>晴天</item>
+        <item>多云</item>
+        <item>阴天</item>
+        <item>小雨</item>
+        <item>大雨</item>
+        <item>雷雨</item>
+        <item>下雪</item>
+        <item>大风</item>
+        <item>雾</item>
+        <item>彩虹</item>
+    </string-array>
+    <string-array name="stamps">
+        <item>落叶</item>
+        <item>咖啡</item>
+        <item>月亮</item>
+        <item>小花</item>
+        <item>云朵</item>
+        <item>猫爪</item>
+        <item>邮戳</item>
+        <item>新芽</item>
+    </string-array>
+    <string-array name="papers">
+        <item>暖白纸</item>
+        <item>横线纸</item>
+        <item>方格纸</item>
+        <item>复古纸</item>
+    </string-array>
+    <string-array name="frames">
+        <item>拍立得</item>
+        <item>邮票</item>
+        <item>原照片</item>
+    </string-array>
+</resources>

@@ -1,0 +1,248 @@
+<resources>
+    <string name="app_name">拾日册·日々</string>
+    <string name="language">言語</string>
+    <string name="choose_language">言語を選択</string>
+    <string name="language_hint">あとで設定から変更できます。</string>
+    <string name="next_step">次へ</string>
+    <string name="apply_language">変更する</string>
+    <string name="tagline">一日一葉、日々を綴る。</string>
+    <string name="start_question">いつから記録を始めますか？</string>
+    <string name="start_hint">誕生日を選んでも大丈夫。あとで設定から変更できます。</string>
+    <string name="start_existing">これまでの記録は残ります。開始日は設定から変更できます。</string>
+    <string name="pick_start">開始日を選ぶ</string>
+    <string name="start_today">今日から始める</string>
+    <string name="start_from">%1$sから始める</string>
+    <string name="search_entries">日記を検索</string>
+    <string name="settings">設定</string>
+    <string name="close">閉じる</string>
+    <string name="cancel">キャンセル</string>
+    <string name="ok">決定</string>
+    <string name="got_it">わかりました</string>
+    <string name="retry_save">もう一度保存</string>
+    <string name="clear">クリア</string>
+    <string name="back">‹  戻る</string>
+    <string name="open">開く</string>
+    <string name="previous">前の記録</string>
+    <string name="next">次の記録</string>
+    <string name="year_recap">一年の思い出</string>
+    <string name="today">今日</string>
+    <string name="weekday_today">%1$s · 今日</string>
+    <string name="memory">思い出を開く</string>
+    <string name="blank_period">この時期の記録はまだありません</string>
+    <string name="blank_today">何気ない日々を、そっとしまう。</string>
+    <string name="blank_day">この日はまだ白紙です。</string>
+    <string name="tap_write">タップして書く   ↗</string>
+    <string name="archive_hint">ゆっくり、日々を綴ろう。</string>
+    <string name="edit_month_cover">月の表紙を編集</string>
+    <string name="edit_year_cover">年の表紙を編集</string>
+    <string name="go_today">今日に戻る  ⌃</string>
+    <string name="prev_month">前の月</string>
+    <string name="next_month">次の月</string>
+    <string name="prev_year">前年</string>
+    <string name="next_year">翌年</string>
+    <string name="prev_years">前の12年</string>
+    <string name="next_years">次の12年</string>
+    <string name="select_year">年を選択</string>
+    <string name="select_month">月を選択</string>
+    <string name="back_calendar">カレンダーに戻る</string>
+    <string name="has_entry">日記あり</string>
+    <string name="jump">移動</string>
+    <string name="jump_date">日付へ移動</string>
+    <string name="search_title">あの日を探す</string>
+    <string name="search_hint">本文や表紙のひとことを検索</string>
+    <string name="mood">気分</string>
+    <string name="weather">天気</string>
+    <string name="seal">シール</string>
+    <string name="has_photo">写真あり</string>
+    <string name="no_results">該当する日記はありません</string>
+    <string name="sample">サンプル</string>
+    <string name="fold">⌄  閉じる</string>
+    <string name="sample_entry">サンプル</string>
+    <string name="saved">保存済み</string>
+    <string name="saving">保存中…</string>
+    <string name="write_own">自分で書く</string>
+    <string name="done">完了</string>
+    <string name="edit">編集</string>
+    <string name="more">その他</string>
+    <string name="no_mood">気分なし</string>
+    <string name="no_weather">天気なし</string>
+    <string name="caption_hint">表紙のひとこと・空欄なら本文の最初の一文</string>
+    <string name="entry_hint">今日、心に残ったことは？</string>
+    <string name="text_tool">文字</string>
+    <string name="photo_tool">＋ 写真</string>
+    <string name="sticker_tool">ステッカー</string>
+    <string name="paper_tool">便せん</string>
+    <string name="finish_item">完了</string>
+    <string name="frame_tool">フレーム</string>
+    <string name="bring_front">最前面へ</string>
+    <string name="send_back">最背面へ</string>
+    <string name="remove">外す</string>
+    <string name="choose_seal">表紙のシール</string>
+    <string name="choose_sticker">ステッカーを選ぶ</string>
+    <string name="choose_frame">写真のスタイル</string>
+    <string name="choose_paper">便せんを選ぶ</string>
+    <string name="this_day">この日の日記</string>
+    <string name="editor_help">写真やステッカーは指で移動、2本指で回転・拡大縮小できます。選択すると下のメニューで重なり順も変えられます。</string>
+    <string name="move_to_trash">ゴミ箱に移動</string>
+    <string name="move_prompt">ゴミ箱に移動しますか？</string>
+    <string name="move_note">30日以内なら設定から復元できます。</string>
+    <string name="move_confirm">移動</string>
+    <string name="remove_prompt">このページから外しますか？</string>
+    <string name="remove_note">端末の元の写真は残ります。</string>
+    <string name="demo">半年分のサンプル</string>
+    <string name="demo_note">今回のみ表示します。バックアップや書き出しには含まれません。</string>
+    <string name="archive_start">記録の開始日</string>
+    <string name="haptic">触覚フィードバック</string>
+    <string name="haptic_note">ページが止まったときや年月の切り替え時に軽く振動します。</string>
+    <string name="paper_sound">紙をめくる音</string>
+    <string name="paper_sound_note">日記を開くときと閉じるときに再生します。</string>
+    <string name="backup">すべてバックアップ</string>
+    <string name="backup_note">日記、写真、レイアウト、月と年の表紙、設定、ゴミ箱を保存します。パスワードで暗号化できます。</string>
+    <string name="restore_backup">バックアップから復元</string>
+    <string name="restore_note">端末の日記と統合します。既存の表紙は残し、音と振動はバックアップの設定を使います。</string>
+    <string name="export_pdf">PDFアルバムを書き出す</string>
+    <string name="export_note">期間を選んで、読み返したり印刷したりできます。</string>
+    <string name="trash">ゴミ箱</string>
+    <string name="trash_note">%1$d件。削除から30日後に自動的に消去されます。</string>
+    <string name="browsing">めくり方</string>
+    <string name="browsing_note">下にドラッグすると過去へ、上で今日に戻ります。ピンチで月・年に切り替えられます。右端をなぞって早送りし、指を左にずらすと細かく選べます。</string>
+    <string name="cover_tip">月や年の画面下部から、それぞれの表紙にタイトルや写真を設定できます。</string>
+    <string name="support">作者を応援</string>
+    <string name="support_note">%1$sを友達に紹介したり、チップで作者を応援したりできます。</string>
+    <string name="storage_note">%1$s · %2$s\n日記はこの端末だけに保存されます。アンインストール前にバックアップを取り、安全な場所に保管してください。</string>
+    <string name="backup_password_note">空欄の場合は暗号化されません。パスワードを忘れると復元できません。</string>
+    <string name="restore_password_note">同じ日の日記がある場合は端末の内容を残し、バックアップ側はゴミ箱に移します。暗号化していない場合は空欄にしてください。</string>
+    <string name="backup_password">パスワード（任意）</string>
+    <string name="repeat_password">パスワードを再入力</string>
+    <string name="save_to">保存先を選択</string>
+    <string name="select_backup">ファイルを選択</string>
+    <string name="pdf_album">PDFアルバム</string>
+    <string name="from_date">開始日</string>
+    <string name="to_date">終了日</string>
+    <string name="album_start">アルバムの開始日</string>
+    <string name="album_end">アルバムの終了日</string>
+    <string name="pdf_details">日記は%1$d件です。空白の日は省きます。PDFは暗号化されません。</string>
+    <string name="export_file">書き出す</string>
+    <string name="empty_trash">ゴミ箱は空です。</string>
+    <string name="untitled_entry">写真やステッカー、気分の記録</string>
+    <string name="restore">復元</string>
+    <string name="delete">完全に削除</string>
+    <string name="restore_prompt">この日記を復元しますか？</string>
+    <string name="restore_conflict">同じ日の日記はゴミ箱に移動します。</string>
+    <string name="delete_prompt">完全に削除しますか？</string>
+    <string name="delete_note">この日記と中の写真はゴミ箱から復元できなくなります。</string>
+    <string name="select_again">バックアップをもう一度選んでください。</string>
+    <string name="select_dates_again">日付をもう一度選んでください。</string>
+    <string name="saved_backup">バックアップを保存しました</string>
+    <string name="restored">バックアップを復元しました</string>
+    <string name="restored_conflicts">復元しました。日付が重なる%1$d件はゴミ箱に移動しました。</string>
+    <string name="saved_pdf">アルバムを保存しました</string>
+    <string name="error_backup">保存先と空き容量を確認して、もう一度バックアップしてください。</string>
+    <string name="error_restore">復元できません。ファイル、パスワード、空き容量を確認してください。</string>
+    <string name="error_pdf">書き出せません。保存先と空き容量を確認してください。</string>
+    <string name="error_read">日記を読み込めません。元のファイルは残っています。</string>
+    <string name="error_save">保存できません。空き容量を確認し、もう一度お試しください。</string>
+    <string name="error_photo">写真を開けません。別の写真を選んでください。</string>
+    <string name="error_change">変更を保存できません。端末の空き容量を確認してください。</string>
+    <string name="gallery">アルバム</string>
+    <string name="cover_heading">%1$sの表紙</string>
+    <string name="reset_cover">初期設定に戻す</string>
+    <string name="month_title">月のタイトル（任意）</string>
+    <string name="year_title">年のタイトル（任意）</string>
+    <string name="year_caption">この一年にひとこと</string>
+    <string name="month_caption">この月にひとこと</string>
+    <string name="title_hint">空欄の場合は、この期間で文章のある最新の日記から、表紙のひとことか本文の最初の一文を使います。</string>
+    <string name="cover_photos">表紙の写真</string>
+    <string name="auto_photos">自動</string>
+    <string name="manual_photos">自分で選ぶ</string>
+    <string name="auto_year">四半期ごとに、写真のある最新の日記の1枚目を使います。最大4枚です。</string>
+    <string name="auto_month">新しい日記から順に、各ページの下のレイヤーから最大3枚を選びます。</string>
+    <string name="no_auto_photos">この期間の写真はありません。「自分で選ぶ」でアルバムから追加できます。</string>
+    <string name="auto_photo_number">自動選択の写真 %1$d</string>
+    <string name="photo_count">%1$d / %2$d 枚を選択</string>
+    <string name="add_gallery">＋ アルバムから追加</string>
+    <string name="no_photos">写真がありません。アルバムから追加するか、タイトルだけで保存できます。</string>
+    <string name="pick_photos_help">タップした順に並びます。もう一度タップすると選択を解除します。選ばなければ写真は表示されません。</string>
+    <string name="selected_number">%1$d枚目</string>
+    <string name="photo_not_selected">未選択</string>
+    <string name="photo_label">%1$sの写真</string>
+    <string name="save_cover">表紙を保存</string>
+    <string name="recommendation">「%1$s」で日々を綴ってみませんか。月や年ごとにタイトルをつけて、好きな写真を表紙にできます。日記は端末の中だけに保存されます。</string>
+    <string name="error_open">対応するアプリが見つかりません。</string>
+    <string name="support_intro">「%1$s」を使ってくださり、ありがとうございます。日記が好きな方にご紹介いただけるとうれしいです。</string>
+    <string name="share">友達に紹介</string>
+    <string name="share_version">Android 版 %1$s</string>
+    <string name="share_download">Android 版 %1$s をダウンロード</string>
+    <string name="share_note">日記や写真は共有されません。</string>
+    <string name="tips">作者にチップを贈る</string>
+    <string name="tips_note">ブラウザで愛発電（Afdian）を開きます。チップは任意です。すべての機能を無料で使えます。</string>
+
+    <plurals name="recorded_days">
+        <item quantity="other">%1$d日分の記録</item>
+    </plurals>
+    <plurals name="entry_results">
+        <item quantity="other">日記 %1$d件</item>
+    </plurals>
+
+    <string-array name="view_levels">
+        <item>日</item>
+        <item>月</item>
+        <item>年</item>
+    </string-array>
+    <string-array name="week_short">
+        <item>月</item>
+        <item>火</item>
+        <item>水</item>
+        <item>木</item>
+        <item>金</item>
+        <item>土</item>
+        <item>日</item>
+    </string-array>
+    <string-array name="moods">
+        <item>楽しい</item>
+        <item>穏やか</item>
+        <item>幸せ</item>
+        <item>わくわく</item>
+        <item>感動</item>
+        <item>のんびり</item>
+        <item>恋しい</item>
+        <item>疲れた</item>
+        <item>悲しい</item>
+        <item>不安</item>
+        <item>怒り</item>
+        <item>迷い</item>
+    </string-array>
+    <string-array name="skies">
+        <item>晴れ</item>
+        <item>薄曇り</item>
+        <item>曇り</item>
+        <item>小雨</item>
+        <item>大雨</item>
+        <item>雷雨</item>
+        <item>雪</item>
+        <item>強風</item>
+        <item>霧</item>
+        <item>虹</item>
+    </string-array>
+    <string-array name="stamps">
+        <item>落ち葉</item>
+        <item>コーヒー</item>
+        <item>月</item>
+        <item>花</item>
+        <item>雲</item>
+        <item>肉球</item>
+        <item>消印</item>
+        <item>新芽</item>
+    </string-array>
+    <string-array name="papers">
+        <item>生成り</item>
+        <item>横罫</item>
+        <item>方眼</item>
+        <item>レトロ</item>
+    </string-array>
+    <string-array name="frames">
+        <item>チェキ風</item>
+        <item>切手風</item>
+        <item>そのまま</item>
+    </string-array>
+</resources>
