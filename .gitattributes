@@ -1,0 +1,22 @@
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+*.kt text eol=lf
+*.kts text eol=lf
+*.jar binary
+*.png binary
+*.webp binary
+keystore.properties* export-ignore
+*.jks export-ignore
+*.keystore export-ignore
+
+
+
+
+
+
+
+
+
+
+
