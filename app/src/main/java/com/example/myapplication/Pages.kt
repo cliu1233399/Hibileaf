@@ -144,7 +144,8 @@ import java.time.LocalDate
             Text(t[R.string.browsing_note],color=faint,fontSize=14.sp,modifier=Modifier.padding(vertical=8.dp))
             Text(t[R.string.cover_tip],color=faint,fontSize=14.sp)
             Spacer(Modifier.height(18.dp))
-            Action(t[R.string.support],t.format(R.string.support_note,name)){modal=R.string.support}
+            Action(t[R.string.share],t[R.string.share_options]){modal=R.string.share}
+            Action(t[R.string.support],t[R.string.support_note]){modal=R.string.support}
             Text(t.format(R.string.storage_note,name,BuildConfig.VERSION_NAME),color=faint,fontSize=13.sp,modifier=Modifier.padding(vertical=20.dp))
         }
     }
@@ -152,6 +153,7 @@ import java.time.LocalDate
         dismiss()
         applyLanguage(language)
     }
+    if(modal==R.string.share) ShareWithFriends(dismiss)
     if(modal==R.string.support) SupportAuthor(dismiss)
     if(modal==R.string.backup || modal==R.string.restore_backup) {
         val writing=modal==R.string.backup

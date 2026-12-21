@@ -108,7 +108,7 @@
     <string name="browsing_note">下にドラッグすると過去へ、上で今日に戻ります。ピンチで月・年に切り替えられます。右端をなぞって早送りし、指を左にずらすと細かく選べます。</string>
     <string name="cover_tip">月や年の画面下部から、それぞれの表紙にタイトルや写真を設定できます。</string>
     <string name="support">作者を応援</string>
-    <string name="support_note">%1$sを友達に紹介したり、チップで作者を応援したりできます。</string>
+    <string name="support_note">任意のチップで開発を応援できます。</string>
     <string name="storage_note">%1$s · %2$s\n日記はこの端末だけに保存されます。アンインストール前にバックアップを取り、安全な場所に保管してください。</string>
     <string name="backup_password_note">空欄の場合は暗号化されません。パスワードを忘れると復元できません。</string>
     <string name="restore_password_note">同じ日の日記がある場合は端末の内容を残し、バックアップ側はゴミ箱に移します。暗号化していない場合は空欄にしてください。</string>
@@ -169,13 +169,23 @@
     <string name="save_cover">表紙を保存</string>
     <string name="recommendation">「%1$s」で日々を綴ってみませんか。月や年ごとにタイトルをつけて、好きな写真を表紙にできます。日記は端末の中だけに保存されます。</string>
     <string name="error_open">対応するアプリが見つかりません。</string>
-    <string name="support_intro">「%1$s」を使ってくださり、ありがとうございます。日記が好きな方にご紹介いただけるとうれしいです。</string>
+    <string name="support_intro">「%1$s」で日々を記録してくださり、ありがとうございます。広告はなく、これからもすべての機能を無料で使えます。</string>
+    <string name="support_body">いつか読み返したくなる日々を残すお手伝いができたら、少しだけ応援していただけるとうれしいです。いただいたチップは、もっと多くの方に使っていただけるよう、アプリストアへの公開や iOS 版の開発に使います。</string>
+    <string name="share_options">APK ファイルかダウンロードリンクを送れます。</string>
+    <string name="send_apk">APK ファイルを送る</string>
+    <string name="apk_detail">この端末にインストールされている Android 版 %1$s を送ります。</string>
+    <string name="preparing_apk">APK を準備中…</string>
+    <string name="split_apk">分割 APK のため、ダウンロードリンクをご利用ください。</string>
+    <string name="apk_failed">APK を準備できませんでした。再試行するか、リンクを共有してください。</string>
+    <string name="share_link">ダウンロードリンクを共有</string>
+    <string name="link_detail">アプリの紹介文と最新版のリンク、インストールのヒントを送ります。</string>
+    <string name="install_help">インストール方法がわからないときは、このリンクを AI アシスタントに送って、手順を一つずつ教えてもらってください。</string>
     <string name="share">友達に紹介</string>
     <string name="share_version">Android 版 %1$s</string>
-    <string name="share_download">Android 版 %1$s をダウンロード</string>
+    <string name="share_download">Android 版 %1$s · 最新版をダウンロード</string>
     <string name="share_note">日記や写真は共有されません。</string>
     <string name="tips">作者にチップを贈る</string>
-    <string name="tips_note">ブラウザで愛発電（Afdian）を開きます。チップは任意です。すべての機能を無料で使えます。</string>
+    <string name="tips_note">ブラウザで愛発電（Afdian）を開きます。チップは任意で、贈らなくてもすべての機能を使えます。</string>
 
     <plurals name="recorded_days">
         <item quantity="other">%1$d日分の記録</item>

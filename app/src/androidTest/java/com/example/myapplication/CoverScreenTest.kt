@@ -77,8 +77,8 @@ class CoverScreenTest {
         }
     }
 
-    @Test fun supportOpensBrowserAndSharesOnlyVersionedText() {
-        val requests = mutableListOf<Intent>()
+    private fun captureLaunches(content: @Composable () -> Unit): List<Intent> {
+        val requests = java.util.concurrent.CopyOnWriteArrayList<Intent>()
         ui.setContent {
             val base = LocalContext.current
             val capture = remember(base) {
@@ -87,20 +87,33 @@ class CoverScreenTest {
                 }
             }
             CompositionLocalProvider(LocalContext provides capture) {
-                MaterialTheme { SupportAuthor {} }
+                MaterialTheme { content() }
             }
         }
+        return requests
+    }
+
+    @Test fun supportOnlyOpensTheTipPage() {
+        val requests = captureLaunches { SupportAuthor {} }
+        ui.onNodeWithText(t[R.string.share]).assertDoesNotExist()
+        ui.onNodeWithText(t[R.string.support_body]).assertExists()
         ui.onNodeWithText(t[R.string.tips]).performScrollTo().performClick()
-        ui.onNodeWithText(t[R.string.share]).performScrollTo().performClick()
         ui.runOnIdle {
-            assertEquals(2, requests.size)
-            val browser = requests.first()
+            val browser = requests.single()
             assertEquals(Intent.ACTION_VIEW, browser.action)
             assertEquals("https://afdian.com/a/hibileaf", browser.dataString)
             assertTrue(browser.hasCategory(Intent.CATEGORY_BROWSABLE))
             assertTrue(browser.selector!!.hasCategory(Intent.CATEGORY_BROWSABLE))
             assertNull(browser.extras)
-            val chooser = requests.last()
+        }
+    }
+
+    @Test fun sharingALinkOnlySendsThePublicMessage() {
+        val requests = captureLaunches { ShareWithFriends {} }
+        ui.onNodeWithText(t[R.string.tips]).assertDoesNotExist()
+        ui.onNodeWithText(t[R.string.share_link]).performScrollTo().performClick()
+        ui.runOnIdle {
+            val chooser = requests.single()
             assertEquals(Intent.ACTION_CHOOSER, chooser.action)
             @Suppress("DEPRECATION")
             val share = requireNotNull(chooser.getParcelableExtra<Intent>(Intent.EXTRA_INTENT))
@@ -110,6 +123,41 @@ class CoverScreenTest {
             assertEquals(setOf(Intent.EXTRA_TEXT), share.extras!!.keySet())
             assertNull(share.data)
             assertNull(share.clipData)
+        }
+    }
+
+    @Suppress("DEPRECATION")
+    @Test fun sharingApkGrantsReadAccessToTheInstalledPackageOnly() {
+        val context = androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().targetContext
+        val requests = captureLaunches { ShareWithFriends {} }
+        ui.onNodeWithText(t[R.string.send_apk]).performScrollTo().performClick()
+        ui.waitUntil(timeoutMillis = 10000) { requests.isNotEmpty() }
+        val chooser = requests.single()
+        assertEquals(Intent.ACTION_CHOOSER, chooser.action)
+        val send = requireNotNull(chooser.getParcelableExtra<Intent>(Intent.EXTRA_INTENT))
+        assertEquals(Intent.ACTION_SEND, send.action)
+        assertEquals("application/vnd.android.package-archive", send.type)
+        assertEquals(setOf(Intent.EXTRA_STREAM), send.extras!!.keySet())
+        assertEquals(Intent.FLAG_GRANT_READ_URI_PERMISSION, send.flags)
+        val uri = requireNotNull(send.getParcelableExtra<android.net.Uri>(Intent.EXTRA_STREAM))
+        assertEquals("content", uri.scheme)
+        assertEquals(context.packageName + ".apkshare", uri.authority)
+        assertEquals("Hibileaf-${BuildConfig.VERSION_NAME}.apk", uri.lastPathSegment)
+        assertEquals(uri, send.clipData!!.getItemAt(0).uri)
+        fun digest(input: java.io.InputStream) = input.use {
+            val hash = java.security.MessageDigest.getInstance("SHA-256")
+            val buffer = ByteArray(8192)
+            while (true) {
+                val count = it.read(buffer)
+                if (count < 0) break
+                hash.update(buffer, 0, count)
+            }
+            hash.digest()
+        }
+        assertArrayEquals(digest(java.io.File(context.applicationInfo.sourceDir).inputStream()),
+            digest(requireNotNull(context.contentResolver.openInputStream(uri))))
+        assertThrows(IllegalArgumentException::class.java) {
+            androidx.core.content.FileProvider.getUriForFile(context, uri.authority!!, context.media("journal.json"))
         }
     }
 }
