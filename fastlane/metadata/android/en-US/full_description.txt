@@ -1,0 +1,11 @@
+Hibileaf (拾日册·日々) is a local-first diary app that turns every day into a paper archive file. Days stack into months, months into years — flip through your life like a cabinet of dossiers.
+
+* Fully local: no account, no network, no ads, no tracking
+* Day / month / year archive browsing with a paper, paperclip and postmark aesthetic
+* Mood, weather, cover sentence and seal for each day
+* Photos, stickers and letter paper
+* Autosave, recycle bin, encrypted backup and restore
+* Share the installer or download link with friends
+* Free and open source (GPL-3.0)
+
+Your diary never leaves your phone.
