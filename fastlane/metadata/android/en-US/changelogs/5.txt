@@ -1,0 +1,1 @@
+Import text entries from TXT, Markdown, Day One JSON, ZIP files or the clipboard. Preview entries, adjust dates and choose what to save. Same-day entries are skipped by default. You can append text without replacing existing entries or photos. Media attachments are not imported.

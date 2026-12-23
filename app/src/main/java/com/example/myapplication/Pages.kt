@@ -135,6 +135,7 @@ import java.time.LocalDate
             }
             Action(t[R.string.haptic],t[R.string.haptic_note],book.feedback){vm.change(book.copy(feedback=!book.feedback))}
             Action(t[R.string.paper_sound],t[R.string.paper_sound_note],book.sound){vm.change(book.copy(sound=!book.sound))}
+            Action(t[R.string.import_diary],t[R.string.import_hint]){vm.importSession=ImportSession()}
             Action(t[R.string.backup],t[R.string.backup_note]){modal=R.string.backup}
             Action(t[R.string.restore_backup],t[R.string.restore_note]){modal=R.string.restore_backup}
             Action(t[R.string.export_pdf],t[R.string.export_note]){modal=R.string.pdf_album}
@@ -153,6 +154,7 @@ import java.time.LocalDate
         dismiss()
         applyLanguage(language)
     }
+    vm.importSession?.let { ImportDiary(vm, it, book, today) }
     if(modal==R.string.share) ShareWithFriends(dismiss)
     if(modal==R.string.support) SupportAuthor(dismiss)
     if(modal==R.string.backup || modal==R.string.restore_backup) {

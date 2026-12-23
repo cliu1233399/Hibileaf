@@ -1,0 +1,23 @@
+<resources>
+    <string name="import_diary">导入日记</string>
+    <string name="import_hint">从文件、压缩包或剪贴板迁移文字</string>
+    <string name="import_intro">选择其他应用导出的 TXT、Markdown、Day One JSON 或 ZIP，也可以粘贴文字。先预览，确认后才会写入。</string>
+    <string name="import_files">选择文件（可多选）</string>
+    <string name="import_clip">从剪贴板粘贴</string>
+    <string name="import_limits">只导入文字，照片等附件会跳过。每次最多 5,000 篇，文本合计 4 MiB，压缩包解压前后均限 128 MiB。</string>
+    <string name="import_preview">导入预览</string>
+    <string name="import_explain">点日期可修改，点正文可查看全文。同一天默认只保留第一篇，已有日记优先。勾选同日条目可追加文字，不会覆盖原文。</string>
+    <string name="import_ignored">附件不导入 · %1$d　其他跳过项 · %2$d</string>
+    <string name="import_date">修改导入日期</string>
+    <string name="import_future">未来日期，修改后可导入</string>
+    <string name="import_append">追加到同一日的末尾</string>
+    <string name="import_conflict">同日已有日记，已跳过</string>
+    <string name="import_skip">已跳过</string>
+    <string name="import_new">新建日记</string>
+    <string name="import_undated">未识别到日期，暂用今天</string>
+    <string name="import_summary">新建 %1$d　追加 %2$d　跳过 %3$d</string>
+    <string name="import_confirm">确认导入（%1$d）</string>
+    <string name="import_success">已导入 %1$d 条记录</string>
+    <string name="import_empty_clip">剪贴板中没有可导入的文字。</string>
+    <string name="import_error">未能读取日记。请检查日期、文件格式、大小和编码。支持 UTF-8 和带 BOM 的 UTF-16。没有写入任何内容。</string>
+</resources>

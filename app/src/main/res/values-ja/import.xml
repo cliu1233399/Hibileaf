@@ -1,0 +1,23 @@
+<resources>
+    <string name="import_diary">日記を取り込む</string>
+    <string name="import_hint">ファイル、ZIP、クリップボードから</string>
+    <string name="import_intro">他のアプリから書き出した TXT、Markdown、Day One JSON、ZIP を選ぶか、テキストを貼り付けます。内容を確認してから保存できます。</string>
+    <string name="import_files">ファイルを選択（複数可）</string>
+    <string name="import_clip">クリップボードから貼り付け</string>
+    <string name="import_limits">テキストのみ取り込みます。写真などの添付ファイルは除外されます。1 回につき 5,000 件、テキスト合計 4 MiB まで。ZIP は展開前後ともに 128 MiB までです。</string>
+    <string name="import_preview">取り込みプレビュー</string>
+    <string name="import_explain">日付をタップして変更、本文をタップして全文を表示できます。同じ日は既存の日記を優先し、なければ先頭の 1 件を選択します。重複分にチェックを入れると本文に追記します。</string>
+    <string name="import_ignored">添付ファイルを除外 · %1$d　その他の除外 · %2$d</string>
+    <string name="import_date">日付を変更</string>
+    <string name="import_future">今日以前の日付に変更してください</string>
+    <string name="import_append">同じ日の末尾に追記</string>
+    <string name="import_conflict">同じ日に日記あり · スキップ</string>
+    <string name="import_skip">スキップ</string>
+    <string name="import_new">新しい日記</string>
+    <string name="import_undated">日付が見つからないため、今日を仮設定しました</string>
+    <string name="import_summary">新規 %1$d　追記 %2$d　除外 %3$d</string>
+    <string name="import_confirm">取り込む（%1$d）</string>
+    <string name="import_success">%1$d 件を取り込みました</string>
+    <string name="import_empty_clip">クリップボードにテキストがありません。</string>
+    <string name="import_error">日記を読み込めませんでした。日付、形式、サイズ、文字コード（UTF-8 または BOM 付き UTF-16）をご確認ください。保存は行われていません。</string>
+</resources>

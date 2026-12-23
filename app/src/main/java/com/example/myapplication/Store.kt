@@ -143,6 +143,7 @@ class DiaryModel(private val app: Application) : AndroidViewModel(app), ArchiveS
     var busy by mutableStateOf(false)
     var saved by mutableStateOf(true)
     var opened by mutableStateOf<LocalDate?>(null)
+    internal var importSession by mutableStateOf<ImportSession?>(null)
     internal var coverDraft by mutableStateOf<CoverDraft?>(null)
         private set
     override var selected by mutableStateOf(LocalDate.now())

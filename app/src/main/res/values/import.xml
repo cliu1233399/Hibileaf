@@ -1,0 +1,23 @@
+<resources>
+    <string name="import_diary">Import entries</string>
+    <string name="import_hint">From files, ZIP archives or the clipboard</string>
+    <string name="import_intro">Select TXT, Markdown, Day One JSON or ZIP exports, or paste text. Review your entries before saving.</string>
+    <string name="import_files">Choose one or more files</string>
+    <string name="import_clip">Paste from clipboard</string>
+    <string name="import_limits">Text only. Photos and other attachments are skipped. Up to 5,000 entries and 4 MiB of text per batch. ZIP limit is 128 MiB before and after unpacking.</string>
+    <string name="import_preview">Review entries</string>
+    <string name="import_explain">Tap a date to change it or text to read it. Existing entries take priority. Only the first entry per day is selected. Check a duplicate to append it without replacing anything.</string>
+    <string name="import_ignored">Excluded attachments · %1$d   Other skipped items · %2$d</string>
+    <string name="import_date">Change entry date</string>
+    <string name="import_future">Choose today or an earlier date</string>
+    <string name="import_append">Append to this day</string>
+    <string name="import_conflict">Same date · skipped</string>
+    <string name="import_skip">Skipped</string>
+    <string name="import_new">New entry</string>
+    <string name="import_undated">No date found. Using today for now.</string>
+    <string name="import_summary">New %1$d · Append %2$d · Skip %3$d</string>
+    <string name="import_confirm">Import selected (%1$d)</string>
+    <string name="import_success">Imported · %1$d</string>
+    <string name="import_empty_clip">Nothing to paste. Copy some text first.</string>
+    <string name="import_error">Could not read entries. Check dates, file type, size and encoding. Use UTF-8 or UTF-16 with a BOM. Nothing was saved.</string>
+</resources>
