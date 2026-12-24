@@ -6,7 +6,7 @@
 
 [下载最新版 APK](https://github.com/cliu1233399/Hibileaf/releases/latest) · [在爱发电支持作者](https://afdian.com/a/hibileaf)
 
-当前版本为 1.0.4，支持 Android 8.0 及以上版本，提供简体中文、日本語和 English 三种界面语言。
+当前版本为 1.0.5，支持 Android 8.0 及以上版本，提供简体中文、日本語和 English 三种界面语言。
 
 ## 记录与回顾
 

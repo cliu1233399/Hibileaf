@@ -21,8 +21,8 @@ val releaseStore = signingValue("storeFile")?.let { rootProject.file(it) }
 val signingReady = releaseStore?.isFile == true &&
     listOf("keyAlias", "storePassword", "keyPassword").all { signingValue(it) != null }
 
-// Keep sync and debug builds usable while the local signing file is incomplete.
-if (!unsignedCiBuild && !signingReady) {
+// F-Droid signs its own builds. Only require credentials when a local signing file exists.
+if (!unsignedCiBuild && signingFile.isFile && !signingReady) {
     tasks.matching { it.name == "preReleaseBuild" }.configureEach {
         doFirst {
             throw GradleException("正式签名未配置完整。请在项目根目录的 keystore.properties 中检查密钥路径、别名和两项密码。")
@@ -30,8 +30,14 @@ if (!unsignedCiBuild && !signingReady) {
     }
 }
 
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}
+
 android {
-    namespace = "com.example.myapplication"
+    namespace = "io.github.cliu1233399.hibileaf"
     compileSdk {
         version = release(37)
     }
@@ -40,8 +46,8 @@ android {
         applicationId = "ink.riji.diary"
         minSdk = 26
         targetSdk = 37
-        versionCode = 5
-        versionName = "1.0.4"
+        versionCode = 6
+        versionName = "1.0.5"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

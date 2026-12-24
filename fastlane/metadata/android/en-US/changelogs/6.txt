@@ -1,0 +1,1 @@
+Fixed F-Droid scan issues. You can install this update over the previous version.
